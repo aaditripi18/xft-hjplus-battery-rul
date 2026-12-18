@@ -1,0 +1,14 @@
+Protocol frozen before any confirmatory download.
+UTC: 2026-12-15T16:23:57Z
+SHA-256 of gates/GATE_BATTERY_PROTOCOL.md (whole file as frozen; copy kept as GATE_BATTERY_PROTOCOL.frozen.md):
+ddbe4907a053921a928c29517520d823ad76717faade7d35a9cb652ebe39ff54
+Confirmatory data present at freeze time: SHA256SUMS.txt battery cmapss xjtu 
+
+Pre-run record 2026-12-15T17:27:11Z
+e535c39bb654b5da529c48089617833cb5fd0db158f02a03e41fb2fecc132929 *gates/battery/gate_conf.py
+d9897817a1f63862fc9abc2cb7bb96b284cb5c45dd8ea870082bb5b723ee2d2c *gates/battery/features_conf.py
+96b534c16b8d08ed0a7fe74b41f41ceaa0ef40a303737b3047446c6d4c91eb39 *gates/battery/safe_pickle.py
+7f482bf2210e6ede1b68eea5c3bc6c71ab8696f355580bdc4b4a28ed618675e2 *gates/g1g2/gate_g1g2.py
+7128f1932c0c0d6567f64aeaec9a6336e34daf28421d04d8613b6c30555140b1 *gates/h1h2/gate_h1h2.py
+c181edffbd2059c63fe9c2ff358fe25f0713d7ffbd039060fec7e7163adb6d37 *data_cache/battery_conf.npz
+a41242abc7cf666ff8bb2e0f568ba9a101519dae33068686d4527ab1253cb735 *results/battery_conf_folds.json

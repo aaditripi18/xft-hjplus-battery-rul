@@ -1,0 +1,9 @@
+data_cache/
+data_raw/*
+!data_raw/README.md
+!data_raw/SHA256SUMS.txt
+results/tables/
+paper/figures/
+__pycache__/
+*.pyc
+.venv/
