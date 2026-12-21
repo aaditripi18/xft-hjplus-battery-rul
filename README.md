@@ -1,7 +1,7 @@
-# XFT-HJ+: failure-triggered adaptation with cell-level conformal intervals for battery RUL
+# XFT-HJ+: failure-triggered transfer learning with cell-level conformal intervals for battery RUL
 
-Code, frozen protocol and result files for the manuscript *Failure-triggered adaptation with cell-level conformal
-guarantees for battery remaining-useful-life prediction under unseen temperature, chemistry and laboratory shifts*.
+Code, frozen protocol and result files for the manuscript *Failure-triggered transfer learning with cell-level
+conformal intervals for battery remaining-useful-life prediction under temperature, chemistry and laboratory shifts*.
 
 A battery model trained under one operating condition, chemistry or laboratory loses accuracy and calibration when
 it is moved to a new one. XFT-HJ+ uses the first few cells that fail under the new condition twice:
